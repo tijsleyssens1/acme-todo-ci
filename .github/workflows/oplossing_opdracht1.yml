@@ -11,6 +11,6 @@ jobs:
       - name: Gebruiker
         run: whoami
       - name: Besturingssysteem
-        run: uname -s
+        run: uname -a
       - name: Inhoud werkmap
         run: ls -a
