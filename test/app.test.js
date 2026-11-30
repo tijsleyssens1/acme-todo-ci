@@ -20,7 +20,7 @@ test('POST /api/todos maakt een todo aan', async (t) => {
   assert.strictEqual(response.status, 201);
 
   const todos = await (await fetch(url)).json();
-  assert.deepStrictEqual(todos.map((todo) => todo.title), ['pipeline_bouwen']);
+  assert.deepStrictEqual(todos.map((todo) => todo.title), ['pipeline bouwen']);
 });
 
 test('ongeldige JSON geeft status 400', async (t) => {
