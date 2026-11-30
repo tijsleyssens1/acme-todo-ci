@@ -18,6 +18,4 @@ jobs:
         with:
           node-version: '24'
       - name: test
-        run: |
-          npm install
-          npm run
+        run: node --test
