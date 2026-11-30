@@ -1,5 +1,7 @@
 name: opdracht 5
 
+on: push
+
 jobs:
   test_22:
     runs-on: ubuntu-latest
