@@ -1,0 +1,23 @@
+name: opdracht 2
+
+on:
+  push:
+    branches:
+      - main
+  
+  pull_request:
+
+jobs:
+  opdracht2:
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout
+        uses: actions/checkout@v4
+      - name: node.js install
+        uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - name: test
+        run: |
+          npm install
+          npm run
