@@ -1,0 +1,18 @@
+name: opdracht1
+
+on:
+  push:
+
+jobs:
+  opdracht1:
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout-repo
+        uses: actions/checkout@v4
+      - name: system
+        run: |
+          echo "Hostname: $(hostname)"
+          echo "Gebruiker: $(whoami)"
+          echo "Besturingssysteem: $(uname -a)"
+          echo "Inhoud van de werkmap:"
+          ls -la
