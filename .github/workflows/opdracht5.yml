@@ -1,0 +1,36 @@
+name: opdracht 5
+
+jobs:
+  test_22:
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout
+        uses: actions/checkout@v4
+      - name: node.js install
+        uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - name: test-22
+        run: node --test
+  test_24:
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout
+        uses: actions/checkout@v4
+      - name: node.js install
+        uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - name: test-24
+        run: node --test
+  test_26:
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout
+        uses: actions/checkout@v4
+      - name: node.js install
+        uses: actions/setup-node@v7
+        with:
+          node-version: '26'
+      - name: test-26
+        run: node --test
