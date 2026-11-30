@@ -1,0 +1,16 @@
+name: opdracht1 model
+
+on: push
+
+jobs:
+  sys-info:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Hostname
+        run: hostname
+      - name: Gebruiker
+        run: whoami
+      - name: Besturingssysteem
+        run: uname -s
+      - name: Inhoud werkmap
+        run: ls -a
